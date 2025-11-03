@@ -1,5 +1,8 @@
 "use client";
 
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
+import { Separator } from "@/components/ui/separator";
 import { getOverallStats } from "../lib/dataProcessing";
 import type { ProcessedAttendanceData, Subject } from "@/types/attendance";
 
@@ -37,71 +40,81 @@ export default function StatsView({ data }: StatsViewProps) {
       <h2 className="text-2xl font-bold">Statistics & Insights</h2>
 
       <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-        <div className="bg-card border border-border rounded-lg p-6 text-center shadow-sm">
-          <div className="text-4xl font-bold text-primary mb-2">
-            {stats.overallPercentage}%
-          </div>
-          <div className="text-sm text-muted-foreground">
-            Overall Attendance
-          </div>
-        </div>
+        <Card>
+          <CardContent className="p-6 text-center">
+            <div className="text-4xl font-bold text-primary mb-2">
+              {stats.overallPercentage}%
+            </div>
+            <div className="text-sm text-muted-foreground">
+              Overall Attendance
+            </div>
+          </CardContent>
+        </Card>
 
-        <div className="bg-card border border-border rounded-lg p-6 text-center shadow-sm">
-          <div className="text-4xl font-bold mb-2">{stats.totalClasses}</div>
-          <div className="text-sm text-muted-foreground">Total Classes</div>
-        </div>
+        <Card>
+          <CardContent className="p-6 text-center">
+            <div className="text-4xl font-bold mb-2">{stats.totalClasses}</div>
+            <div className="text-sm text-muted-foreground">Total Classes</div>
+          </CardContent>
+        </Card>
 
-        <div className="bg-card border border-border rounded-lg p-6 text-center shadow-sm">
-          <div className="text-4xl font-bold mb-2">{daysAttended}</div>
-          <div className="text-sm text-muted-foreground">Days Attended</div>
-        </div>
+        <Card>
+          <CardContent className="p-6 text-center">
+            <div className="text-4xl font-bold mb-2">{daysAttended}</div>
+            <div className="text-sm text-muted-foreground">Days Attended</div>
+          </CardContent>
+        </Card>
 
-        <div className="bg-card border border-border rounded-lg p-6 text-center shadow-sm">
-          <div className="text-4xl font-bold text-green-600 mb-2">
-            {stats.totalPresent}
-          </div>
-          <div className="text-sm text-muted-foreground">Classes Present</div>
-        </div>
+        <Card>
+          <CardContent className="p-6 text-center">
+            <div className="text-4xl font-bold text-green-600 mb-2">
+              {stats.totalPresent}
+            </div>
+            <div className="text-sm text-muted-foreground">Classes Present</div>
+          </CardContent>
+        </Card>
 
-        <div className="bg-card border border-border rounded-lg p-6 text-center shadow-sm">
-          <div className="text-4xl font-bold text-red-600 mb-2">
-            {stats.totalAbsent}
-          </div>
-          <div className="text-sm text-muted-foreground">Classes Missed</div>
-        </div>
+        <Card>
+          <CardContent className="p-6 text-center">
+            <div className="text-4xl font-bold text-red-600 mb-2">
+              {stats.totalAbsent}
+            </div>
+            <div className="text-sm text-muted-foreground">Classes Missed</div>
+          </CardContent>
+        </Card>
 
-        <div className="bg-card border border-border rounded-lg p-6 text-center shadow-sm">
-          <div className="text-4xl font-bold mb-2">{stats.subjectCount}</div>
-          <div className="text-sm text-muted-foreground">Total Subjects</div>
-        </div>
+        <Card>
+          <CardContent className="p-6 text-center">
+            <div className="text-4xl font-bold mb-2">{stats.subjectCount}</div>
+            <div className="text-sm text-muted-foreground">Total Subjects</div>
+          </CardContent>
+        </Card>
       </div>
 
       <div className="grid gap-6 md:grid-cols-2">
-        <div className="bg-card border border-border rounded-lg p-6 shadow-sm">
-          <h3 className="text-lg font-semibold mb-4">
-            Best Performing Subject
-          </h3>
-          <div className="space-y-3">
+        <Card>
+          <CardHeader>
+            <CardTitle>Best Performing Subject</CardTitle>
+          </CardHeader>
+          <CardContent className="space-y-3">
             <div className="text-xl font-bold">{bestSubject.name}</div>
-            <div className="text-sm text-muted-foreground">
-              {bestSubject.code}
-            </div>
+            <Badge variant="secondary">{bestSubject.code}</Badge>
             <div className="text-3xl font-bold text-green-600">
               {bestSubject.percentage}%
             </div>
             <div className="text-sm text-muted-foreground">
               {bestSubject.present}/{bestSubject.totalClasses} classes attended
             </div>
-          </div>
-        </div>
+          </CardContent>
+        </Card>
 
-        <div className="bg-card border border-border rounded-lg p-6 shadow-sm">
-          <h3 className="text-lg font-semibold mb-4">Needs Improvement</h3>
-          <div className="space-y-3">
+        <Card>
+          <CardHeader>
+            <CardTitle>Needs Improvement</CardTitle>
+          </CardHeader>
+          <CardContent className="space-y-3">
             <div className="text-xl font-bold">{worstSubject.name}</div>
-            <div className="text-sm text-muted-foreground">
-              {worstSubject.code}
-            </div>
+            <Badge variant="secondary">{worstSubject.code}</Badge>
             <div className="text-3xl font-bold text-orange-600">
               {worstSubject.percentage}%
             </div>
@@ -109,43 +122,46 @@ export default function StatsView({ data }: StatsViewProps) {
               {worstSubject.present}/{worstSubject.totalClasses} classes
               attended
             </div>
-          </div>
-        </div>
+          </CardContent>
+        </Card>
       </div>
 
       {atRiskSubjects.length > 0 && (
-        <div className="bg-destructive/10 border border-destructive/20 rounded-lg p-6">
-          <h3 className="text-lg font-semibold mb-4 text-destructive">
-            ⚠️ Subjects At Risk (Below 75%)
-          </h3>
-          <div className="space-y-3">
+        <Card className="border-destructive/50 bg-destructive/5">
+          <CardHeader>
+            <CardTitle className="text-destructive">
+              ⚠️ Subjects At Risk (Below 75%)
+            </CardTitle>
+          </CardHeader>
+          <CardContent className="space-y-3">
             {atRiskSubjects.map((subject: Subject) => (
-              <div
-                key={subject.code}
-                className="bg-card border border-border rounded-lg p-4"
-              >
-                <div className="flex items-center justify-between">
-                  <div className="flex-1">
-                    <div className="font-semibold">{subject.name}</div>
-                    <div className="text-sm text-muted-foreground">
-                      {subject.code}
+              <Card key={subject.code}>
+                <CardContent className="p-4">
+                  <div className="flex items-center justify-between">
+                    <div className="flex-1">
+                      <div className="font-semibold">{subject.name}</div>
+                      <Badge variant="outline" className="mt-1">
+                        {subject.code}
+                      </Badge>
+                    </div>
+                    <div className="text-right">
+                      <div className="text-2xl font-bold text-destructive">
+                        {subject.percentage}%
+                      </div>
+                      <div className="text-xs text-muted-foreground">
+                        Need{" "}
+                        {Math.ceil(
+                          0.75 * subject.totalClasses - subject.present
+                        )}{" "}
+                        more
+                      </div>
                     </div>
                   </div>
-                  <div className="text-right">
-                    <div className="text-2xl font-bold text-destructive">
-                      {subject.percentage}%
-                    </div>
-                    <div className="text-xs text-muted-foreground">
-                      Need{" "}
-                      {Math.ceil(0.75 * subject.totalClasses - subject.present)}{" "}
-                      more
-                    </div>
-                  </div>
-                </div>
-              </div>
+                </CardContent>
+              </Card>
             ))}
-          </div>
-        </div>
+          </CardContent>
+        </Card>
       )}
     </div>
   );

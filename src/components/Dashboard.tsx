@@ -8,7 +8,9 @@ import {
   TrendingUp,
   AlertCircle,
 } from "lucide-react";
-import SubjectSummary from "./SubjectSummary";
+import { Button } from "@/components/ui/button";
+import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
+import SubjectsView from "./SubjectsView";
 import SubjectCalendar from "./SubjectCalendar";
 import DayView from "./DayView";
 import StatsView from "./StatsView";
@@ -25,7 +27,8 @@ interface Tab {
 }
 
 export default function Dashboard() {
-  const [activeTab, setActiveTab] = useState<string>("summary");
+  // mobile-first: default to subjects-only focus
+  const [activeTab, setActiveTab] = useState<string>("subjects");
   const [attendanceData, setAttendanceData] =
     useState<ProcessedAttendanceData | null>(null);
   const [loading, setLoading] = useState<boolean>(true);
@@ -67,49 +70,45 @@ export default function Dashboard() {
   }
 
   const tabs: Tab[] = [
-    { id: "summary", name: "Subject Summary", icon: BarChart3 },
-    { id: "calendar", name: "Calendar View", icon: Calendar },
-    { id: "day", name: "Daily View", icon: CalendarDays },
-    { id: "stats", name: "Statistics", icon: TrendingUp },
+    { id: "subjects", name: "Subjects", icon: BarChart3 },
+    { id: "calendar", name: "Calendar", icon: Calendar },
+    { id: "day", name: "Daily", icon: CalendarDays },
+    { id: "stats", name: "Stats", icon: TrendingUp },
   ];
 
   return (
     <div className="w-full">
-      <div className="space-y-6">
-        <header className="text-center space-y-2 py-6">
-          <h1 className="text-4xl font-bold tracking-tight">
-            Attendance Dashboard
-          </h1>
-          <p className="text-muted-foreground">
-            Track and analyze your attendance records
+      <div className="space-y-4">
+        <header className="text-center py-4">
+          <h1 className="text-2xl font-bold tracking-tight">Attendance</h1>
+          <p className="text-sm text-muted-foreground">
+            Subjects focused dashboard
           </p>
         </header>
 
-        <div className="bg-card border border-border rounded-lg p-2">
-          <nav className="flex flex-wrap gap-2">
-            {tabs.map((tab) => {
-              const Icon = tab.icon;
-              const isActive = activeTab === tab.id;
-              return (
-                <button
-                  key={tab.id}
-                  onClick={() => setActiveTab(tab.id)}
-                  className={`flex items-center gap-2 px-4 py-2 rounded-md transition-colors ${
-                    isActive
-                      ? "bg-primary text-primary-foreground shadow-sm"
-                      : "hover:bg-accent hover:text-accent-foreground"
-                  }`}
-                >
-                  <Icon className="h-4 w-4" />
-                  <span className="font-medium">{tab.name}</span>
-                </button>
-              );
-            })}
-          </nav>
+        {/* Desktop / tablet tabs (visible from md up) */}
+        <div className="hidden md:block">
+          <Tabs
+            value={activeTab}
+            onValueChange={setActiveTab}
+            className="w-full"
+          >
+            <TabsList className="grid w-full grid-cols-4">
+              {tabs.map((tab) => {
+                const Icon = tab.icon;
+                return (
+                  <TabsTrigger key={tab.id} value={tab.id} className="gap-2">
+                    <Icon className="h-4 w-4" />
+                    <span>{tab.name}</span>
+                  </TabsTrigger>
+                );
+              })}
+            </TabsList>
+          </Tabs>
         </div>
 
-        <div className="min-h-[400px]">
-          {activeTab === "summary" && <SubjectSummary data={attendanceData} />}
+        <div className="min-h-[420px] pb-20 md:pb-4">
+          {activeTab === "subjects" && <SubjectsView data={attendanceData} />}
           {activeTab === "calendar" && (
             <SubjectCalendar data={attendanceData} />
           )}
@@ -117,6 +116,32 @@ export default function Dashboard() {
           {activeTab === "stats" && <StatsView data={attendanceData} />}
         </div>
       </div>
+
+      {/* Bottom navigation - mobile first, thumb friendly */}
+      <nav className="fixed left-0 right-0 bottom-0 bg-card/95 backdrop-blur-sm border-t border-border shadow-lg md:hidden z-50">
+        <div className="safe-bottom">
+          <div className="flex items-center justify-around px-2 py-3">
+            {tabs.map((tab) => {
+              const Icon = tab.icon;
+              const isActive = activeTab === tab.id;
+              return (
+                <Button
+                  key={tab.id}
+                  variant={isActive ? "default" : "ghost"}
+                  size="sm"
+                  onClick={() => setActiveTab(tab.id)}
+                  className={`flex flex-col items-center justify-center gap-1 h-auto py-2 min-w-[64px] ${
+                    isActive ? "" : "text-muted-foreground"
+                  }`}
+                >
+                  <Icon className="w-6 h-6" />
+                  <span className="text-xs font-medium">{tab.name}</span>
+                </Button>
+              );
+            })}
+          </div>
+        </div>
+      </nav>
     </div>
   );
 }
