@@ -1,0 +1,866 @@
+[
+  {
+    "fsubcode": "G5080",
+    "fsubname": "Overview of Indian Culture",
+    "fperiod": "3",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-04"
+  },
+  {
+    "fsubcode": "G0030",
+    "fsubname": "UI and UX Design",
+    "fperiod": "5",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-04"
+  },
+  {
+    "fsubcode": "G0040",
+    "fsubname": "Financial Management",
+    "fperiod": "6",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-04"
+  },
+  {
+    "fsubcode": "G0020",
+    "fsubname": "Text and Speech Analysis",
+    "fperiod": "7",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-04"
+  },
+  {
+    "fsubcode": "G0030",
+    "fsubname": "UI and UX Design",
+    "fperiod": "1",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-05"
+  },
+  {
+    "fsubcode": "G0010",
+    "fsubname": "Data Privacy and Internet Security",
+    "fperiod": "2",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-05"
+  },
+  {
+    "fsubcode": "G5080",
+    "fsubname": "Overview of Indian Culture",
+    "fperiod": "3",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-05"
+  },
+  {
+    "fsubcode": "G0020",
+    "fsubname": "Text and Speech Analysis",
+    "fperiod": "5",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-05"
+  },
+  {
+    "fsubcode": "G0220",
+    "fsubname": "Indian Knowledge Systems",
+    "fperiod": "5",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-05"
+  },
+  {
+    "fsubcode": "G0010",
+    "fsubname": "Data Privacy and Internet Security",
+    "fperiod": "1",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-06"
+  },
+  {
+    "fsubcode": "G5080",
+    "fsubname": "Overview of Indian Culture",
+    "fperiod": "3",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-06"
+  },
+  {
+    "fsubcode": "G0020",
+    "fsubname": "Text and Speech Analysis",
+    "fperiod": "5",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-06"
+  },
+  {
+    "fsubcode": "G0040",
+    "fsubname": "Financial Management",
+    "fperiod": "6",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-06"
+  },
+  {
+    "fsubcode": "G0040",
+    "fsubname": "Financial Management",
+    "fperiod": "6",
+    "fnoclass": "1",
+    "fpresent": "A",
+    "date": "2025-08-07"
+  },
+  {
+    "fsubcode": "G0010",
+    "fsubname": "Data Privacy and Internet Security",
+    "fperiod": "7",
+    "fnoclass": "2",
+    "fpresent": "P",
+    "date": "2025-08-07"
+  },
+  {
+    "fsubcode": "GP010",
+    "fsubname": "Practice of a Modern Tool for Data Science",
+    "fperiod": "1",
+    "fnoclass": "2",
+    "fpresent": "A",
+    "date": "2025-08-11"
+  },
+  {
+    "fsubcode": "G5080",
+    "fsubname": "Overview of Indian Culture",
+    "fperiod": "3",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-11"
+  },
+  {
+    "fsubcode": "G0030",
+    "fsubname": "UI and UX Design",
+    "fperiod": "5",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-11"
+  },
+  {
+    "fsubcode": "G0040",
+    "fsubname": "Financial Management",
+    "fperiod": "6",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-11"
+  },
+  {
+    "fsubcode": "G0020",
+    "fsubname": "Text and Speech Analysis",
+    "fperiod": "7",
+    "fnoclass": "1",
+    "fpresent": "A",
+    "date": "2025-08-11"
+  },
+  {
+    "fsubcode": "G0030",
+    "fsubname": "UI and UX Design",
+    "fperiod": "1",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-12"
+  },
+  {
+    "fsubcode": "G0010",
+    "fsubname": "Data Privacy and Internet Security",
+    "fperiod": "2",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-12"
+  },
+  {
+    "fsubcode": "G5080",
+    "fsubname": "Overview of Indian Culture",
+    "fperiod": "3",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-12"
+  },
+  {
+    "fsubcode": "G0020",
+    "fsubname": "Text and Speech Analysis",
+    "fperiod": "5",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-12"
+  },
+  {
+    "fsubcode": "G0220",
+    "fsubname": "Indian Knowledge Systems",
+    "fperiod": "5",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-12"
+  },
+  {
+    "fsubcode": "G0010",
+    "fsubname": "Data Privacy and Internet Security",
+    "fperiod": "1",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-13"
+  },
+  {
+    "fsubcode": "G0030",
+    "fsubname": "UI and UX Design",
+    "fperiod": "2",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-13"
+  },
+  {
+    "fsubcode": "G5080",
+    "fsubname": "Overview of Indian Culture",
+    "fperiod": "3",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-13"
+  },
+  {
+    "fsubcode": "G0020",
+    "fsubname": "Text and Speech Analysis",
+    "fperiod": "5",
+    "fnoclass": "1",
+    "fpresent": "A",
+    "date": "2025-08-13"
+  },
+  {
+    "fsubcode": "G0040",
+    "fsubname": "Financial Management",
+    "fperiod": "6",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-13"
+  },
+  {
+    "fsubcode": "G0010",
+    "fsubname": "Data Privacy and Internet Security",
+    "fperiod": "1",
+    "fnoclass": "2",
+    "fpresent": "P",
+    "date": "2025-08-14"
+  },
+  {
+    "fsubcode": "G0040",
+    "fsubname": "Financial Management",
+    "fperiod": "6",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-14"
+  },
+  {
+    "fsubcode": "G0010",
+    "fsubname": "Data Privacy and Internet Security",
+    "fperiod": "7",
+    "fnoclass": "1",
+    "fpresent": "A",
+    "date": "2025-08-14"
+  },
+  {
+    "fsubcode": "GP010",
+    "fsubname": "Practice of a Modern Tool for Data Science",
+    "fperiod": "1",
+    "fnoclass": "2",
+    "fpresent": "A",
+    "date": "2025-08-18"
+  },
+  {
+    "fsubcode": "G5080",
+    "fsubname": "Overview of Indian Culture",
+    "fperiod": "3",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-18"
+  },
+  {
+    "fsubcode": "G0030",
+    "fsubname": "UI and UX Design",
+    "fperiod": "5",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-18"
+  },
+  {
+    "fsubcode": "G0040",
+    "fsubname": "Financial Management",
+    "fperiod": "6",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-18"
+  },
+  {
+    "fsubcode": "G0020",
+    "fsubname": "Text and Speech Analysis",
+    "fperiod": "7",
+    "fnoclass": "1",
+    "fpresent": "A",
+    "date": "2025-08-18"
+  },
+  {
+    "fsubcode": "G0030",
+    "fsubname": "UI and UX Design",
+    "fperiod": "1",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-19"
+  },
+  {
+    "fsubcode": "G0010",
+    "fsubname": "Data Privacy and Internet Security",
+    "fperiod": "2",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-19"
+  },
+  {
+    "fsubcode": "G5080",
+    "fsubname": "Overview of Indian Culture",
+    "fperiod": "3",
+    "fnoclass": "1",
+    "fpresent": "A",
+    "date": "2025-08-19"
+  },
+  {
+    "fsubcode": "G0020",
+    "fsubname": "Text and Speech Analysis",
+    "fperiod": "5",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-19"
+  },
+  {
+    "fsubcode": "G0220",
+    "fsubname": "Indian Knowledge Systems",
+    "fperiod": "5",
+    "fnoclass": "1",
+    "fpresent": "A",
+    "date": "2025-08-19"
+  },
+  {
+    "fsubcode": "G0010",
+    "fsubname": "Data Privacy and Internet Security",
+    "fperiod": "1",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-20"
+  },
+  {
+    "fsubcode": "G0030",
+    "fsubname": "UI and UX Design",
+    "fperiod": "2",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-20"
+  },
+  {
+    "fsubcode": "G5080",
+    "fsubname": "Overview of Indian Culture",
+    "fperiod": "3",
+    "fnoclass": "1",
+    "fpresent": "A",
+    "date": "2025-08-20"
+  },
+  {
+    "fsubcode": "G0020",
+    "fsubname": "Text and Speech Analysis",
+    "fperiod": "5",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-20"
+  },
+  {
+    "fsubcode": "G0010",
+    "fsubname": "Data Privacy and Internet Security",
+    "fperiod": "1",
+    "fnoclass": "2",
+    "fpresent": "P",
+    "date": "2025-08-21"
+  },
+  {
+    "fsubcode": "G0040",
+    "fsubname": "Financial Management",
+    "fperiod": "6",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-21"
+  },
+  {
+    "fsubcode": "G0010",
+    "fsubname": "Data Privacy and Internet Security",
+    "fperiod": "7",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-21"
+  },
+  {
+    "fsubcode": "G0020",
+    "fsubname": "Text and Speech Analysis",
+    "fperiod": "1",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-25"
+  },
+  {
+    "fsubcode": "GP010",
+    "fsubname": "Practice of a Modern Tool for Data Science",
+    "fperiod": "1",
+    "fnoclass": "2",
+    "fpresent": "P",
+    "date": "2025-08-25"
+  },
+  {
+    "fsubcode": "G5080",
+    "fsubname": "Overview of Indian Culture",
+    "fperiod": "3",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-25"
+  },
+  {
+    "fsubcode": "G0030",
+    "fsubname": "UI and UX Design",
+    "fperiod": "5",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-25"
+  },
+  {
+    "fsubcode": "G0040",
+    "fsubname": "Financial Management",
+    "fperiod": "6",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-25"
+  },
+  {
+    "fsubcode": "G0030",
+    "fsubname": "UI and UX Design",
+    "fperiod": "1",
+    "fnoclass": "1",
+    "fpresent": "A",
+    "date": "2025-08-26"
+  },
+  {
+    "fsubcode": "G0010",
+    "fsubname": "Data Privacy and Internet Security",
+    "fperiod": "2",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-26"
+  },
+  {
+    "fsubcode": "G0020",
+    "fsubname": "Text and Speech Analysis",
+    "fperiod": "5",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-26"
+  },
+  {
+    "fsubcode": "G0220",
+    "fsubname": "Indian Knowledge Systems",
+    "fperiod": "5",
+    "fnoclass": "1",
+    "fpresent": "A",
+    "date": "2025-08-26"
+  },
+  {
+    "fsubcode": "G0030",
+    "fsubname": "UI and UX Design",
+    "fperiod": "2",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-08-27"
+  },
+  {
+    "fsubcode": "G0010",
+    "fsubname": "Data Privacy and Internet Security",
+    "fperiod": "1",
+    "fnoclass": "2",
+    "fpresent": "P",
+    "date": "2025-08-28"
+  },
+  {
+    "fsubcode": "GP010",
+    "fsubname": "Practice of a Modern Tool for Data Science",
+    "fperiod": "1",
+    "fnoclass": "2",
+    "fpresent": "P",
+    "date": "2025-09-01"
+  },
+  {
+    "fsubcode": "G5080",
+    "fsubname": "Overview of Indian Culture",
+    "fperiod": "3",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-09-01"
+  },
+  {
+    "fsubcode": "G0030",
+    "fsubname": "UI and UX Design",
+    "fperiod": "5",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-09-01"
+  },
+  {
+    "fsubcode": "G0040",
+    "fsubname": "Financial Management",
+    "fperiod": "6",
+    "fnoclass": "1",
+    "fpresent": "A",
+    "date": "2025-09-01"
+  },
+  {
+    "fsubcode": "G0020",
+    "fsubname": "Text and Speech Analysis",
+    "fperiod": "7",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-09-01"
+  },
+  {
+    "fsubcode": "G0030",
+    "fsubname": "UI and UX Design",
+    "fperiod": "1",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-09-02"
+  },
+  {
+    "fsubcode": "G0010",
+    "fsubname": "Data Privacy and Internet Security",
+    "fperiod": "2",
+    "fnoclass": "1",
+    "fpresent": "A",
+    "date": "2025-09-02"
+  },
+  {
+    "fsubcode": "G5080",
+    "fsubname": "Overview of Indian Culture",
+    "fperiod": "3",
+    "fnoclass": "1",
+    "fpresent": "A",
+    "date": "2025-09-02"
+  },
+  {
+    "fsubcode": "G0020",
+    "fsubname": "Text and Speech Analysis",
+    "fperiod": "5",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-09-02"
+  },
+  {
+    "fsubcode": "G0010",
+    "fsubname": "Data Privacy and Internet Security",
+    "fperiod": "1",
+    "fnoclass": "1",
+    "fpresent": "A",
+    "date": "2025-09-03"
+  },
+  {
+    "fsubcode": "G0030",
+    "fsubname": "UI and UX Design",
+    "fperiod": "2",
+    "fnoclass": "1",
+    "fpresent": "A",
+    "date": "2025-09-03"
+  },
+  {
+    "fsubcode": "G5080",
+    "fsubname": "Overview of Indian Culture",
+    "fperiod": "3",
+    "fnoclass": "1",
+    "fpresent": "A",
+    "date": "2025-09-03"
+  },
+  {
+    "fsubcode": "G0020",
+    "fsubname": "Text and Speech Analysis",
+    "fperiod": "5",
+    "fnoclass": "1",
+    "fpresent": "A",
+    "date": "2025-09-03"
+  },
+  {
+    "fsubcode": "G0010",
+    "fsubname": "Data Privacy and Internet Security",
+    "fperiod": "1",
+    "fnoclass": "2",
+    "fpresent": "P",
+    "date": "2025-09-04"
+  },
+  {
+    "fsubcode": "G0010",
+    "fsubname": "Data Privacy and Internet Security",
+    "fperiod": "7",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-09-04"
+  },
+  {
+    "fsubcode": "GP010",
+    "fsubname": "Practice of a Modern Tool for Data Science",
+    "fperiod": "1",
+    "fnoclass": "2",
+    "fpresent": "A",
+    "date": "2025-09-08"
+  },
+  {
+    "fsubcode": "G5080",
+    "fsubname": "Overview of Indian Culture",
+    "fperiod": "3",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-09-08"
+  },
+  {
+    "fsubcode": "G0030",
+    "fsubname": "UI and UX Design",
+    "fperiod": "5",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-09-08"
+  },
+  {
+    "fsubcode": "G0040",
+    "fsubname": "Financial Management",
+    "fperiod": "6",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-09-08"
+  },
+  {
+    "fsubcode": "G0020",
+    "fsubname": "Text and Speech Analysis",
+    "fperiod": "7",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-09-08"
+  },
+  {
+    "fsubcode": "G0030",
+    "fsubname": "UI and UX Design",
+    "fperiod": "1",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-09-09"
+  },
+  {
+    "fsubcode": "G5080",
+    "fsubname": "Overview of Indian Culture",
+    "fperiod": "3",
+    "fnoclass": "1",
+    "fpresent": "A",
+    "date": "2025-09-09"
+  },
+  {
+    "fsubcode": "G0020",
+    "fsubname": "Text and Speech Analysis",
+    "fperiod": "5",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-09-09"
+  },
+  {
+    "fsubcode": "G0220",
+    "fsubname": "Indian Knowledge Systems",
+    "fperiod": "6",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-09-09"
+  },
+  {
+    "fsubcode": "G0010",
+    "fsubname": "Data Privacy and Internet Security",
+    "fperiod": "1",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-09-10"
+  },
+  {
+    "fsubcode": "G0030",
+    "fsubname": "UI and UX Design",
+    "fperiod": "2",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-09-10"
+  },
+  {
+    "fsubcode": "G0020",
+    "fsubname": "Text and Speech Analysis",
+    "fperiod": "5",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-09-10"
+  },
+  {
+    "fsubcode": "G0040",
+    "fsubname": "Financial Management",
+    "fperiod": "6",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-09-10"
+  },
+  {
+    "fsubcode": "G0010",
+    "fsubname": "Data Privacy and Internet Security",
+    "fperiod": "1",
+    "fnoclass": "2",
+    "fpresent": "P",
+    "date": "2025-09-11"
+  },
+  {
+    "fsubcode": "G0040",
+    "fsubname": "Financial Management",
+    "fperiod": "6",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-09-11"
+  },
+  {
+    "fsubcode": "G0010",
+    "fsubname": "Data Privacy and Internet Security",
+    "fperiod": "7",
+    "fnoclass": "1",
+    "fpresent": "A",
+    "date": "2025-09-11"
+  },
+  {
+    "fsubcode": "G0010",
+    "fsubname": "Data Privacy and Internet Security",
+    "fperiod": "1",
+    "fnoclass": "2",
+    "fpresent": "P",
+    "date": "2025-09-18"
+  },
+  {
+    "fsubcode": "G0040",
+    "fsubname": "Financial Management",
+    "fperiod": "6",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-09-18"
+  },
+  {
+    "fsubcode": "G0010",
+    "fsubname": "Data Privacy and Internet Security",
+    "fperiod": "7",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-09-18"
+  },
+  {
+    "fsubcode": "G5080",
+    "fsubname": "Overview of Indian Culture",
+    "fperiod": "3",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-09-22"
+  },
+  {
+    "fsubcode": "G0020",
+    "fsubname": "Text and Speech Analysis",
+    "fperiod": "7",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-09-22"
+  },
+  {
+    "fsubcode": "G0020",
+    "fsubname": "Text and Speech Analysis",
+    "fperiod": "1",
+    "fnoclass": "1",
+    "fpresent": "A",
+    "date": "2025-09-23"
+  },
+  {
+    "fsubcode": "G0010",
+    "fsubname": "Data Privacy and Internet Security",
+    "fperiod": "2",
+    "fnoclass": "1",
+    "fpresent": "A",
+    "date": "2025-09-23"
+  },
+  {
+    "fsubcode": "G5080",
+    "fsubname": "Overview of Indian Culture",
+    "fperiod": "3",
+    "fnoclass": "1",
+    "fpresent": "A",
+    "date": "2025-09-23"
+  },
+  {
+    "fsubcode": "G0220",
+    "fsubname": "Indian Knowledge Systems",
+    "fperiod": "6",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-09-23"
+  },
+  {
+    "fsubcode": "G0010",
+    "fsubname": "Data Privacy and Internet Security",
+    "fperiod": "1",
+    "fnoclass": "1",
+    "fpresent": "A",
+    "date": "2025-09-24"
+  },
+  {
+    "fsubcode": "G0040",
+    "fsubname": "Financial Management",
+    "fperiod": "2",
+    "fnoclass": "1",
+    "fpresent": "A",
+    "date": "2025-09-24"
+  },
+  {
+    "fsubcode": "G0020",
+    "fsubname": "Text and Speech Analysis",
+    "fperiod": "5",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-09-24"
+  },
+  {
+    "fsubcode": "G0010",
+    "fsubname": "Data Privacy and Internet Security",
+    "fperiod": "1",
+    "fnoclass": "2",
+    "fpresent": "A",
+    "date": "2025-09-25"
+  },
+  {
+    "fsubcode": "G0040",
+    "fsubname": "Financial Management",
+    "fperiod": "6",
+    "fnoclass": "1",
+    "fpresent": "A",
+    "date": "2025-09-25"
+  },
+  {
+    "fsubcode": "G5080",
+    "fsubname": "Overview of Indian Culture",
+    "fperiod": "3",
+    "fnoclass": "1",
+    "fpresent": "P",
+    "date": "2025-09-29"
+  },
+  {
+    "fsubcode": "G0040",
+    "fsubname": "Financial Management",
+    "fperiod": "6",
+    "fnoclass": "1",
+    "fpresent": "A",
+    "date": "2025-09-29"
+  }
+]
