@@ -1,24 +1,20 @@
 "use client";
 
-import { useState, useEffect } from "react";
-import {
-  BarChart3,
-  Calendar,
-  CalendarDays,
-  TrendingUp,
-  AlertCircle,
-} from "lucide-react";
+import { useState } from "react";
+import { BarChart3, Calendar, CalendarDays, TrendingUp } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
+import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import SubjectsView from "./SubjectsView";
 import SubjectCalendar from "./SubjectCalendar";
 import DayView from "./DayView";
 import StatsView from "./StatsView";
+import WelcomeScreen from "./WelcomeScreen";
+import LoadingScreen from "./LoadingScreen";
+import SyncControl from "./SyncControl";
+import UserSettings from "./UserSettings";
+import { useAttendanceData } from "@/hooks/useAttendanceData";
 import { processAttendanceData } from "../lib/dataProcessing";
-import type {
-  ProcessedAttendanceData,
-  AttendanceRecord,
-} from "@/types/attendance";
+import type { ProcessedAttendanceData } from "@/types/attendance";
 
 interface Tab {
   id: string;
@@ -29,43 +25,42 @@ interface Tab {
 export default function Dashboard() {
   // mobile-first: default to subjects-only focus
   const [activeTab, setActiveTab] = useState<string>("subjects");
-  const [attendanceData, setAttendanceData] =
-    useState<ProcessedAttendanceData | null>(null);
-  const [loading, setLoading] = useState<boolean>(true);
 
-  useEffect(() => {
-    fetch("/attendance_data.json")
-      .then((res) => res.json())
-      .then((data: AttendanceRecord[]) => {
-        const processed = processAttendanceData(data);
-        setAttendanceData(processed);
-        setLoading(false);
-      })
-      .catch((err) => {
-        console.error("Error loading attendance data:", err);
-        setLoading(false);
-      });
-  }, []);
+  // Use attendance data hook
+  const {
+    data,
+    regno,
+    lastSyncTime,
+    isLoading,
+    isFetching,
+    isValidating,
+    error,
+    validateAndFetch,
+    refreshData,
+    incrementalFetch,
+    clearData,
+    hasData,
+    isFirstTime,
+  } = useAttendanceData();
 
-  if (loading) {
-    return (
-      <div className="flex items-center justify-center min-h-screen">
-        <div className="text-center">
-          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-primary mx-auto mb-4"></div>
-          <p className="text-muted-foreground">Loading attendance data...</p>
-        </div>
-      </div>
-    );
+  // Process data for components
+  const attendanceData: ProcessedAttendanceData | null = data
+    ? processAttendanceData(data)
+    : null;
+
+  // Show loading screen on initial load
+  if (isLoading) {
+    return <LoadingScreen />;
   }
 
-  if (!attendanceData) {
+  // Show welcome screen for first-time users
+  if (isFirstTime || !hasData) {
     return (
-      <div className="flex items-center justify-center min-h-screen">
-        <div className="text-center text-destructive">
-          <AlertCircle className="h-12 w-12 mx-auto mb-4" />
-          <p>Failed to load attendance data</p>
-        </div>
-      </div>
+      <WelcomeScreen
+        onSubmit={validateAndFetch}
+        isLoading={isValidating || isFetching}
+        error={error}
+      />
     );
   }
 
@@ -79,11 +74,27 @@ export default function Dashboard() {
   return (
     <div className="w-full">
       <div className="space-y-4">
-        <header className="text-center py-4">
-          <h1 className="text-2xl font-bold tracking-tight">Attendance</h1>
-          <p className="text-sm text-muted-foreground">
-            Subjects focused dashboard
-          </p>
+        <header className="flex items-center justify-between py-4 px-4 md:px-0">
+          <div>
+            <h1 className="text-2xl font-bold tracking-tight">Attendance</h1>
+            <p className="text-sm text-muted-foreground">Track your progress</p>
+          </div>
+          <div className="flex items-center gap-2">
+            <SyncControl
+              lastSyncTime={lastSyncTime}
+              onFullSync={refreshData}
+              onIncrementalSync={incrementalFetch}
+              isSyncing={isFetching}
+            />
+            {regno && (
+              <UserSettings
+                currentRegno={regno}
+                onChangeUser={validateAndFetch}
+                onClearData={clearData}
+                isLoading={isFetching}
+              />
+            )}
+          </div>
         </header>
 
         {/* Desktop / tablet tabs (visible from md up) */}
