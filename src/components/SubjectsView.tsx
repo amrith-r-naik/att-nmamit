@@ -3,9 +3,8 @@
 import { useState, useMemo } from "react";
 import { Search, AlertCircle } from "lucide-react";
 import { Input } from "@/components/ui/input";
-import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
-import type { ProcessedAttendanceData, Subject } from "@/types/attendance";
+import type { ProcessedAttendanceData } from "@/types/attendance";
 
 interface SubjectsViewProps {
   data: ProcessedAttendanceData;
@@ -80,7 +79,7 @@ export default function SubjectsView({ data }: SubjectsViewProps) {
 
       {/* Subject list */}
       <div className="space-y-3">
-        {filtered.map((subject, idx) => {
+        {filtered.map((subject, _) => {
           const pct = parseFloat(subject.percentage);
           const isAtRisk = pct < 75;
 
@@ -138,7 +137,7 @@ export default function SubjectsView({ data }: SubjectsViewProps) {
       {/* Empty state */}
       {filtered.length === 0 && (
         <div className="text-center py-12 text-muted-foreground">
-          <p>No subjects found matching "{query}"</p>
+          <p>No subjects found matching &quot;{query}&quot;</p>
         </div>
       )}
     </div>

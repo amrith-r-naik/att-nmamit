@@ -13,7 +13,6 @@ import {
   getAttendanceData,
   getCurrentRegno,
   clearAttendanceData,
-  type StoredAttendanceData,
 } from "@/lib/attendanceStorage";
 
 interface UseAttendanceDataReturn {

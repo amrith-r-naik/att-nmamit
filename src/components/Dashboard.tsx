@@ -119,12 +119,18 @@ export default function Dashboard() {
         </div>
 
         <div className="min-h-[420px] pb-20 md:pb-4">
-          {activeTab === "subjects" && <SubjectsView data={attendanceData} />}
-          {activeTab === "calendar" && (
+          {activeTab === "subjects" && attendanceData && (
+            <SubjectsView data={attendanceData} />
+          )}
+          {activeTab === "calendar" && attendanceData && (
             <SubjectCalendar data={attendanceData} />
           )}
-          {activeTab === "day" && <DayView data={attendanceData} />}
-          {activeTab === "stats" && <StatsView data={attendanceData} />}
+          {activeTab === "day" && attendanceData && (
+            <DayView data={attendanceData} />
+          )}
+          {activeTab === "stats" && attendanceData && (
+            <StatsView data={attendanceData} />
+          )}
         </div>
       </div>
 
